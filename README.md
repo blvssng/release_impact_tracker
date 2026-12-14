@@ -21,6 +21,14 @@ An end-to-end analytics project: a business brief, API ingestion into a database
 
 Full definitions: [docs/methodology.md](docs/methodology.md).
 
+## 1.2. While modeled around a record label release scenario, the analytical framework and data pipeline apply directly to any team measuring how new launches shift audience attention and capture whitespace:
+
+* **A&R & Label Strategy Teams:** Identify which release formats (singles, EPs, albums), genres, and release cadences generate sustained listener momentum versus short-lived spikes, highlighting roster and catalog growth opportunities.
+* **Music Marketing & Campaign Teams:** Measure pre- and post-release attention lift across territories and channels to time promotional spend, playlist pitching, and re-engagement campaigns.
+* **Audience Development & Editorial Teams:** Spot high-engagement listener segments, regional growth pockets, and under-served catalog niches where targeted programming can expand reach.
+* **Retail, E-Commerce & Consumer Brands:** Adapt the same release-impact framework to product drops, seasonal campaigns, and SKU launches—tracking customer attention shifts, conversion velocity, and category whitespace.
+* **Data Analytics & Analytics Engineering Teams:** Use the tested ELT architecture, dimensional SQL models, and dual-dashboard setup (Streamlit + static GitHub Pages) as a blueprint for turning raw API ingestion into stakeholder-ready decision tools.
+
 ## 2. Data
 
 | Source | Key | Gives | Used for |
