@@ -1,0 +1,14 @@
+artist_id,artist_name,last_28d,prior_28d,momentum_pct
+9000012,Demo Artist M,1292,1140,13.3
+9000000,Demo Artist A,4121,3733,10.4
+9000005,Demo Artist F,2151,1997,7.7
+9000009,Demo Artist J,2165,2023,7.0
+9000003,Demo Artist D,4679,4449,5.2
+9000010,Demo Artist K,10681,10193,4.8
+9000007,Demo Artist H,10970,10519,4.3
+9000001,Demo Artist B,1252,1207,3.7
+9000011,Demo Artist L,5268,5135,2.6
+9000006,Demo Artist G,2053,2002,2.5
+9000004,Demo Artist E,2048,2007,2.0
+9000008,Demo Artist I,603,609,-1.0
+9000002,Demo Artist C,6332,6450,-1.8

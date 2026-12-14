@@ -1,0 +1,10 @@
+label_group,record_type,n_releases,median_uplift
+IslandEMI,album,4,1.7
+Other UMG,album,2,1.71
+Other label,album,6,1.79
+IslandEMI,ep,1,1.46
+Other UMG,ep,1,1.41
+Other label,ep,1,1.29
+IslandEMI,single,7,1.2
+Other UMG,single,1,1.11
+Other label,single,4,1.34

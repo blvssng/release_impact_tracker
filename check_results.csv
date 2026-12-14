@@ -1,0 +1,8 @@
+check_name,severity,failing_rows,status
+Duplicate release ids in mart.dim_release,critical,0,pass
+Null or negative pageview counts,critical,0,pass
+Release dates in the future or before 2000,critical,0,pass
+Gaps of more than 3 missing days in an artist's pageview series,warn,1,warn
+"Seed artists with no pageview data (wrong article title, or no article)",warn,1,warn
+More than 30% of releases have no label,warn,0,pass
+Fewer than half of releases have a usable measurement window,warn,0,pass

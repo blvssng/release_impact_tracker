@@ -1,0 +1,8 @@
+ord,metric,value
+1,Seed artists,14
+2,Artists found on Deezer,14
+3,Artists with pageview data,13
+4,"Releases in scope (single, EP, album)",62
+5,Releases with a label,62
+6,Releases with a usable 28-day baseline,44
+7,Releases analysed (usable and no other release within 7 days),27

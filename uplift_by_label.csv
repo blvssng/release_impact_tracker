@@ -1,0 +1,4 @@
+segment,n_releases,median_uplift,p25_uplift,p75_uplift,median_incremental_views,pct_meaningful_lift,low_sample
+Other label,11,1.54,1.34,1.79,757.0,91.0,False
+Other UMG,4,1.49,1.33,1.64,770.0,75.0,True
+IslandEMI,12,1.25,1.2,1.63,274.0,58.0,False

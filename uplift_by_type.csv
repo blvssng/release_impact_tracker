@@ -1,0 +1,4 @@
+segment,n_releases,median_uplift,p25_uplift,p75_uplift,median_incremental_views,pct_meaningful_lift,low_sample
+album,12,1.73,1.64,1.81,779.0,100.0,False
+ep,3,1.41,1.35,1.43,382.0,100.0,True
+single,12,1.23,1.2,1.26,209.0,42.0,False

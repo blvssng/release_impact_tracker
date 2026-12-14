@@ -1,0 +1,14 @@
+artist_id,artist_name,nb_fan,avg_daily_views_90d,views_per_1k_fans,segment
+9000008,Demo Artist I,5472,22.0,3.97,Early stage
+9000001,Demo Artist B,26912,44.0,1.63,Early stage
+9000012,Demo Artist M,35354,42.0,1.2,Early stage
+9000005,Demo Artist F,86294,74.0,0.86,Growth opportunity
+9000009,Demo Artist J,88947,72.0,0.81,Early stage
+9000002,Demo Artist C,308515,230.0,0.75,Established
+9000006,Demo Artist G,120059,74.0,0.61,Growth opportunity
+9000004,Demo Artist E,149395,71.0,0.48,Early stage
+9000011,Demo Artist L,494209,178.0,0.36,Established
+9000000,Demo Artist A,415222,141.0,0.34,Established
+9000007,Demo Artist H,1245680,380.0,0.31,Established
+9000010,Demo Artist K,1805922,375.0,0.21,Established
+9000003,Demo Artist D,1139191,163.0,0.14,Established
